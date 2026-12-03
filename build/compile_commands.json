@@ -1,0 +1,80 @@
+[
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Game/Entities/Player.cpp.o -c /home/jann/dev/c++/Hooter/src/Game/Entities/Player.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Game/Entities/Player.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Game/Entities/Player.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Game/Game.cpp.o -c /home/jann/dev/c++/Hooter/src/Game/Game.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Game/Game.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Game/Game.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Game/Renderer.cpp.o -c /home/jann/dev/c++/Hooter/src/Game/Renderer.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Game/Renderer.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Game/Renderer.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Game/Window.cpp.o -c /home/jann/dev/c++/Hooter/src/Game/Window.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Game/Window.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Game/Window.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Game/World/World.cpp.o -c /home/jann/dev/c++/Hooter/src/Game/World/World.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Game/World/World.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Game/World/World.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Utilities/Drawer.cpp.o -c /home/jann/dev/c++/Hooter/src/Utilities/Drawer.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Utilities/Drawer.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Utilities/Drawer.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Utilities/KeyListener.cpp.o -c /home/jann/dev/c++/Hooter/src/Utilities/KeyListener.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Utilities/KeyListener.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Utilities/KeyListener.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Utilities/LinearAlgebra.cpp.o -c /home/jann/dev/c++/Hooter/src/Utilities/LinearAlgebra.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Utilities/LinearAlgebra.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Utilities/LinearAlgebra.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Utilities/Logger.cpp.o -c /home/jann/dev/c++/Hooter/src/Utilities/Logger.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Utilities/Logger.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Utilities/Logger.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Utilities/Pixels.cpp.o -c /home/jann/dev/c++/Hooter/src/Utilities/Pixels.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Utilities/Pixels.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Utilities/Pixels.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Utilities/Random.cpp.o -c /home/jann/dev/c++/Hooter/src/Utilities/Random.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Utilities/Random.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Utilities/Random.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/Utilities/Timer.cpp.o -c /home/jann/dev/c++/Hooter/src/Utilities/Timer.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/Utilities/Timer.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/Utilities/Timer.cpp.o"
+},
+{
+  "directory": "/home/jann/dev/c++/Hooter/build",
+  "command": "/usr/bin/c++  -isystem /usr/local/include/SDL2 -std=gnu++17 -O3 -DNDEBUG -o CMakeFiles/Hooter.dir/src/main.cpp.o -c /home/jann/dev/c++/Hooter/src/main.cpp",
+  "file": "/home/jann/dev/c++/Hooter/src/main.cpp",
+  "output": "CMakeFiles/Hooter.dir/src/main.cpp.o"
+}
+]

@@ -1,0 +1,3 @@
+/home/jann/dev/c++/Hooter/build/CMakeFiles/Hooter.dir
+/home/jann/dev/c++/Hooter/build/CMakeFiles/edit_cache.dir
+/home/jann/dev/c++/Hooter/build/CMakeFiles/rebuild_cache.dir
