@@ -14,7 +14,7 @@ public:
 		bool isPressed;
 		bool isHeld;
 	};
-	keyState* Key = new keyState[KEYCODES];
+	keyState Key[KEYCODES] = {};
 
 private:
 	int m_currentKey = 0;

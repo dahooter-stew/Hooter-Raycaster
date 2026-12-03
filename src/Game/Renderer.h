@@ -17,7 +17,7 @@ class Renderer
 public:
 	Renderer() = default;
 	~Renderer();
-	bool Init(uint16_t width, uint16_t height, uint16_t tangent, vect2f position, float verticalPosition, vect2f direction);
+	bool Init(uint16_t width, uint16_t height, float tangent, vect2f position, float verticalPosition, vect2f direction);
 	void SetTangent(float tangent);
 	void SetCamera(vect2f cameraPosition, float verticalPosition, vect2f cameraDirection);
 	void ClearDepthBuffer();

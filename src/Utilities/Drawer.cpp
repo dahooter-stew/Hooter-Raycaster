@@ -71,7 +71,7 @@ bool Drawer::mOutOfBounds(int x, int y)
 
 void Drawer::mWrapPixel(int& x, int& y)
 {
-	if (x < 0)                x = x % (mWIDTH - 1) + mWIDTH;
+	if (x < 0)                x = ((x % mWIDTH) + mWIDTH) % mWIDTH;
 	else if (x > mWIDTH - 1)  x = x % (mWIDTH);
 	if (y < 0)                y = y % (mHEIGHT - 1) + mHEIGHT;
 	else if (y > mHEIGHT - 1) y = y % (mHEIGHT);

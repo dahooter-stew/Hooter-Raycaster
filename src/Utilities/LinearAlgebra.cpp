@@ -12,6 +12,8 @@ float vect2f::Magnitude() const
 void vect2f::Normalize()
 {
 	float magnitude = Magnitude();
+  if (magnitude < 0.001f)
+    return;
 	x /= magnitude;
 	y /= magnitude;
 }
@@ -55,7 +57,8 @@ float DotProduct(vect2f v1, vect2f v2)
 }
 float DotProduct(float ax, float ay, float bx, float by)
 {
-	return (ax * bx) + (ay * by);
+	// return (ax * bx) + (ay * by);
+  return (ax * by) - (ay * bx);
 }
 float CrossProduct(vect2f v1, vect2f v2)
 {
@@ -108,6 +111,8 @@ float vect3f::Magnitude() const
 void vect3f::Normalize()
 {
 	float magnitude = Magnitude();
+  if (magnitude < 0.001f)
+    return;
 	x /= magnitude;
 	y /= magnitude;
 	z /= magnitude;

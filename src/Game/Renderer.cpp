@@ -11,7 +11,7 @@ Renderer::~Renderer()
 
 }
 
-bool Renderer::Init(uint16_t width, uint16_t height, uint16_t tangent, vect2f position, float verticalPosition, vect2f direction)
+bool Renderer::Init(uint16_t width, uint16_t height, float tangent, vect2f position, float verticalPosition, vect2f direction)
 {
 	mSCREEN_WIDTH = width;
 	mSCREEN_HEIGHT = height;
@@ -52,9 +52,7 @@ void Renderer::SetCamera(vect2f cameraPosition, float verticalPosition, vect2f c
 void Renderer::ClearDepthBuffer()
 {
 	for (size_t i = 0; i < mSCREEN_WIDTH * mSCREEN_HEIGHT; i++)
-	{
 		mDepthBuffer.at(i) = mMAX_FLOAT;
-	}
 }
 
 //this is dogshit
@@ -90,7 +88,7 @@ void Renderer::DrawSectors(Drawer& fDrawer, const World& fWorld)
 					vect2f b2 = fWorld.Vertices[fWorld.Walls[wallIndex].e2];
 
 					//Line segment to Line segment intersection formula
-					float denominator = 1.0f / ((a1.x - a2.x) * (b1.y - b2.y) - (a1.y - a2.y) * (b1.x - b2.x));
+					float denominator = 1.0f / ((a1.x - a2.x) * (b1.y - b2.y) - (a1.y - a2.y) * (b1.x - b2.x)); //TODO: divide by 0 check
 					t = ((a1.x - b1.x) * (b1.y - b2.y) - (a1.y - b1.y) * (b1.x - b2.x)) * denominator;
 					u = ((a1.x - a2.x) * (a1.y - b1.y) - (a1.y - a2.y) * (a1.x - b1.x)) * denominator;
 				}
@@ -114,6 +112,8 @@ void Renderer::DrawSectors(Drawer& fDrawer, const World& fWorld)
 				vect2f cameraRay = ray - mCameraPosition;                                               // to be used to get the distance between the intersection point and player 
 				                                                                                        // get a smaller vector of the current ray 
 				float perpendicularDistance = d.Magnitude() / cameraRay.Magnitude();					// 1 divided by the length of this vector gives the sin of the ray 
+        if (perpendicularDistance < 0.01f)
+          continue;
 				                                                                                         
 				int lineHeight = fWorld.Sectors[sI].height * 2.0f * mINITIAL_WALL_SCALE * mSCREEN_HEIGHT / perpendicularDistance;
 				int offset = mSCREEN_HEIGHT * 2.0f * (-mVerticalPosition + fWorld.Sectors[sI].verticalPosition * mINITIAL_WALL_SCALE + 
@@ -129,9 +129,9 @@ void Renderer::DrawSectors(Drawer& fDrawer, const World& fWorld)
 				if (startY < 0)     		startY = 0;
 				if (endY >= mSCREEN_HEIGHT) endY = mSCREEN_HEIGHT - 1;
 
+        float dist = sqrtf(d.x * d.x + d.y * d.y);
 				for (int y = startY + 1; y <= endY; y++)
 				{
-					float dist = sqrtf(d.x * d.x + d.y * d.y);
 					if (dist < mDepthBuffer.at(y * mSCREEN_WIDTH + x))
 						mDepthBuffer.at(y * mSCREEN_WIDTH + x) = dist;
 					else 
@@ -178,7 +178,7 @@ void Renderer::DrawFloor(Drawer& fDrawer)
 {
 	int32_t yo = mSCREEN_HEIGHT / 2;
 	int32_t xo = mSCREEN_WIDTH  / 2;
-	for (int32_t y = 0; y < yo; y++)
+	for (int32_t y = 1; y < yo; y++)
 	{
 		for (int32_t x = -xo; x < xo; x++)
 		{
@@ -221,6 +221,9 @@ void Renderer::SampleSurface(Drawer& fDrawer, int16_t x, int16_t y, float height
 	x -= xo;
 	y -= yo;
 
+  if (y == 0)
+    return;
+
 	float moveVert = (0.5f + mVerticalPosition - height * mINITIAL_WALL_SCALE) * 2.0f;
 	float fx = (float)x / (float)y * moveVert * mSCREEN_FLOOR_SCALE;
 	float fy = (float)mSCREEN_HEIGHT / (float)y * moveVert;
@@ -235,6 +238,8 @@ void Renderer::SampleSurface(Drawer& fDrawer, int16_t x, int16_t y, float height
 	float dz = height - mVerticalPosition;
 
 	float dist = sqrtf(dx * dx + dy * dy);
+  if (dist < 0.01f)
+    return;
 	if (dist < mDepthBuffer.at((y + yo) * mSCREEN_WIDTH + (x + xo)))
 		mDepthBuffer.at((y + yo) * mSCREEN_WIDTH + (x + xo)) = dist;
 	else 

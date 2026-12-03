@@ -1,4 +1,5 @@
 #include "Timer.h"
+#include <SDL.h>
 
 Timer::Timer()
 {
@@ -26,13 +27,5 @@ float Timer::ElapsedSince()
 
 void Timer::Delay(float seconds)
 {
-	timeInitial = std::chrono::system_clock::now();
-
-	while (true)
-	{
-		timeFinal = std::chrono::system_clock::now();
-		elapsedSeconds = timeFinal - timeInitial;
-
-		if (elapsedSeconds.count() >= seconds) break;
-	}
+  SDL_Delay((int)(seconds * 1000.0f));
 }

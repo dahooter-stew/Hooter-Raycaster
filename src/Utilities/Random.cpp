@@ -22,5 +22,5 @@ float Random::Float(float upperBound)
 
 float Random::Float(float lowerBound, float upperBound)
 {
-	return lowerBound + ((float)rand() / (float)RAND_MAX * (upperBound - lowerBound + 1.0f));
+	return lowerBound + ((float)rand() / (float)RAND_MAX * (upperBound - lowerBound));
 }

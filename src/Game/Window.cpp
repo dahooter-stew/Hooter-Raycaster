@@ -25,7 +25,7 @@ bool Window::Init(const char* title, uint16_t width, uint16_t height)
 void Window::Close()
 {
 	SDL_DestroyWindow(mWindow);
-	SDL_FreeSurface(mWindowSurface);
+	// SDL_FreeSurface(mWindowSurface);
 	mWindow = nullptr;
 	mWindowSurface = nullptr;
 }
@@ -47,5 +47,5 @@ SDL_Surface* Window::GetSurface()
 
 SDL_Window* Window::GetWindow()
 {
-	return nullptr;
+	return mWindow;;
 }
